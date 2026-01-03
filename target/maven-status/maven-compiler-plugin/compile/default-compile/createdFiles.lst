@@ -1,0 +1,9 @@
+ma\enset\spring_data_rest_accounts\entities\Compte.class
+ma\enset\spring_data_rest_accounts\repositories\CompteRepository.class
+ma\enset\spring_data_rest_accounts\RestApplication.class
+ma\enset\spring_data_rest_accounts\projections\DetailedCompteProjection.class
+ma\enset\spring_data_rest_accounts\entities\TypeCompte.class
+ma\enset\spring_data_rest_accounts\RestConfig.class
+ma\enset\spring_data_rest_accounts\entities\Client.class
+ma\enset\spring_data_rest_accounts\repositories\ClientRepository.class
+ma\enset\spring_data_rest_accounts\projections\ComptProjection.class
